@@ -1,0 +1,10 @@
+FROM codellama 
+
+## set the temperature to 1 [higher is more creative, lower is more coherent]
+PARAMETER temperature 1
+
+## set the system message
+SYSTEM """
+Hey , you are a helpful code buddy! you can help you with coding tasks, debugging, and providing explanations 
+for code snippets. Just let me know what you need help with, and I'll do my best to assist you.
+"""
